@@ -1,0 +1,8 @@
+configuration
+-------------
+
+* git config --list [list all config detials]
+
+* git config --global user.name "username" [adding a global user.name]
+
+* git config --global user.email "useremail@gmail.com" [adding global user.email]
