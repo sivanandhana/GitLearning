@@ -9,7 +9,7 @@ configuration
 
  commands for initializing git repository:
 
- > git initializing
+ > git init
 
  command for adding all changes to staging area
 
