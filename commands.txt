@@ -22,3 +22,11 @@ configuration
  command for listing all untracked files:
 
  >git status
+
+ command for listing all remotes
+
+ > git remote -v
+
+ command for add remote
+
+ > git remote add name path
